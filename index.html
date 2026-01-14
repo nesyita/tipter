@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EURO TIPS - Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df259",
+                        "accent-gold": "#FFD700",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            background: rgba(16, 34, 22, 0.8);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(13, 242, 89, 0.1);
+        }
+        .odds-chip {
+            background: rgba(255, 255, 255, 0.05);
+            transition: all 0.2s ease;
+        }
+        .odds-chip:active {
+            background: #0df259;
+            color: #102216;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white">
+<!-- Top Navigation Bar -->
+<div class="fixed top-0 z-50 w-full flex items-center bg-background-dark/90 backdrop-blur-md p-4 pb-2 justify-between">
+<div class="text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+<div class="flex flex-col items-center">
+<h2 class="text-white text-lg font-black leading-tight tracking-[-0.015em] flex-1 text-center">EURO TIPS</h2>
+<div class="h-1 w-8 bg-primary rounded-full"></div>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="relative flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-1 flex h-2 w-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</div>
+<main class="pt-20 pb-24">
+<!-- Hero Section -->
+<div class="@container px-4">
+<div class="@[480px]:p-0">
+<div class="flex min-h-[420px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-end p-6 pb-10" data-alt="Professional football players celebrating on a dark stadium background" style='background-image: linear-gradient(rgba(16, 34, 22, 0.1) 0%, rgba(16, 34, 22, 0.95) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0jOlueNqsieuFJO8tCkk9n_x7QKybtYBuOLOlZfZZOqDdP8cQ6pJMHRPDHbL-Y_vqn9thuw1AMd0v_byCyxeSDN8cRidrpm6ddM7z4iBVcXk65Ot06lLNlVdR5ePKWwI2hdVgXFsPHqqNK3kzAIORTV_c2-h0k7wuWIzqNFB2UcsmvVOpWPua5yaiXwBrj6X8Qcp_NPdfKRKkafBlwekaPD_W9oGU3GANt7-0uPW94kbRVnTtlBKkCh0-HMlvFX5O3ymnX3YSGFAx");'>
+<div class="flex flex-col gap-2 text-center">
+<div class="flex items-center justify-center gap-2 mb-2">
+<span class="material-symbols-outlined text-accent-gold text-lg">star</span>
+<span class="text-accent-gold text-xs font-bold uppercase tracking-widest">Premium Insights</span>
+</div>
+<h1 class="text-white text-4xl font-black leading-tight tracking-tight @[480px]:text-5xl">
+                            Master the Markets
+                        </h1>
+<h2 class="text-gray-300 text-sm font-normal leading-normal max-w-xs mx-auto">
+                            Access Europe's elite football tips and start winning today.
+                        </h2>
+</div>
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-6 bg-primary text-background-dark text-base font-bold shadow-[0_0_20px_rgba(13,242,89,0.4)]">
+<span class="truncate">GO PREMIUM</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section Header: Top Tipsters -->
+<div class="flex items-center justify-between px-4 pt-8 pb-3">
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight">Top Tipsters</h2>
+<a class="text-primary text-xs font-bold uppercase tracking-wider" href="#">See All</a>
+</div>
+<!-- Carousel: Tipsters -->
+<div class="flex overflow-x-auto scrollbar-hide [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-4 gap-4">
+<!-- Tipster 1 -->
+<div class="flex h-auto w-40 flex-col gap-3 text-center bg-white/5 border border-white/10 p-4 rounded-xl">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-20 mx-auto border-2 border-primary" data-alt="Professional sports analyst headshot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdCoZ9lU4r-ucwAtFgoqH2DplDTDIKYSwWmgb_GC_fypwZhyG2_gNbxHUuVk1HpqVd-CR2wkGufnfC6wo6spz5Y74mPFm7WpS7dvxj9utAhvSjAhzfAhv9mPfs_AzQWmitDx9ffewtAJmH6y47EmKGX2hoSbtpMIBRym1ImSksSUIEnaTUpVmCHRADrACuoUchwVq6t6-lBA1sxG79dxrshwgstxhzOcjBmFJeQ6lyVa_jUDJGeAB5pIH6Tyu65aQqivnyWt4aVIeE");'></div>
+<span class="absolute -bottom-1 right-8 bg-primary text-background-dark text-[10px] font-black px-1.5 py-0.5 rounded-full">HOT</span>
+</div>
+<div>
+<p class="text-white text-sm font-bold truncate">Marco Rossi</p>
+<p class="text-primary text-xs font-medium mt-1">ROI: +24%</p>
+<p class="text-gray-400 text-[10px] font-normal">Win: 68%</p>
+</div>
+</div>
+<!-- Tipster 2 -->
+<div class="flex h-auto w-40 flex-col gap-3 text-center bg-white/5 border border-white/10 p-4 rounded-xl">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-20 mx-auto border-2 border-accent-gold" data-alt="Experienced football tipster profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLgigqLt0cJaKQZLAdSXI43Ri_zv4V92bkhjH2o592YlCjqc58ZZ5umR4hl4cBGN9G93ytbAZyisThIlfvLR5IoFBKyD-cIoSTIyQFyhW64BZUlED_hiBbnS2xrRlLsOdMfqkf9ltq9hXJMhzECxmLwQ_OvpjhXDFcUTUCv-lH1Ld9o_jFlKSH18rKbZB-TulHdb9bI7-uyNL-0onHMxPjr71IWbTECmDFzWSzble0osDTrAxpHp9j9q47Yyx7xOgAryZ6E-w2FPf2");'></div>
+<div>
+<p class="text-white text-sm font-bold truncate">Liam O'Brien</p>
+<p class="text-primary text-xs font-medium mt-1">ROI: +18%</p>
+<p class="text-gray-400 text-[10px] font-normal">Win: 72%</p>
+</div>
+</div>
+<!-- Tipster 3 -->
+<div class="flex h-auto w-40 flex-col gap-3 text-center bg-white/5 border border-white/10 p-4 rounded-xl">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-20 mx-auto border-2 border-white/20" data-alt="Expert sports bettor portrait" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAA1qOxPiTbdwlbzaMU4Itl0_7NslTNhyW79luzhccs6hDCIgwVlcWgtMhFZcOQ6-J6y9JPFwCG7KiGA676bJG69Q47u4aIb1pu2HDdP6jkK4b7d4rYIEyOSuRItvEid2pl7iYS332hv3MRlxFL817FqDQpxSzQ0T2n8x5iLAdjgqnpW3IZLzXx4flBcq_qiUO0cKhhexDifuXXq2KU0TPFsrfIEar3p8pKRwC9AW2hR2R5LtwhEnEqx6kWHlb4vpN9AYE2nf_TB1CZ");'></div>
+<div>
+<p class="text-white text-sm font-bold truncate">Elena G.</p>
+<p class="text-primary text-xs font-medium mt-1">ROI: +21%</p>
+<p class="text-gray-400 text-[10px] font-normal">Win: 65%</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Header: Match of the Day -->
+<div class="flex items-center gap-2 px-4 pt-10 pb-3">
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight">Match of the Day</h2>
+</div>
+<!-- Featured Match Card -->
+<div class="px-4">
+<div class="bg-white/5 border border-white/10 rounded-2xl p-6 overflow-hidden relative">
+<div class="absolute top-0 right-0 p-3">
+<div class="flex items-center gap-1.5 bg-red-600/20 px-2 py-1 rounded-full">
+<div class="h-1.5 w-1.5 rounded-full bg-red-500 animate-pulse"></div>
+<span class="text-[10px] font-bold text-red-500 uppercase">Live</span>
+</div>
+</div>
+<div class="flex justify-between items-center mb-8">
+<!-- Home Team -->
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="h-16 w-16 flex items-center justify-center bg-white/10 rounded-full p-2">
+<img alt="Home Team Logo" class="w-12 h-12 object-contain" data-alt="Real Madrid Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgSp4xToskcK8-h1bw6m6LXQEZujHU3sQzYkAkkKN_vbiXyfQs7hLJShYOkMGqeE-ft7ig933Cu_NFUv4JcFOUo_aiIUIC7i8ksBpcoH4C5_zPgJ5sp4N1oswlID1KIggiUvgarQlbq8CZJZxrBIre8Ol4gs8u9RzRHhwRkN3Rhn_Y37nwcqsuk9_A3fAX3ByJVWP2XixkkrzNtsLLpnJ9xrZXjqD4eORHPxuwdzGqQhc7XxGPh91z14lMo8Ot8ouYDnQoi0CCMuGr"/>
+</div>
+<span class="text-xs font-bold text-center">Real Madrid</span>
+</div>
+<!-- Score/Time -->
+<div class="flex flex-col items-center px-4">
+<span class="text-gray-400 text-[10px] font-bold uppercase mb-1">Champions League</span>
+<div class="text-3xl font-black flex gap-2">
+<span>2</span>
+<span class="text-primary">:</span>
+<span>1</span>
+</div>
+<span class="text-primary text-[10px] font-bold mt-1">74'</span>
+</div>
+<!-- Away Team -->
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="h-16 w-16 flex items-center justify-center bg-white/10 rounded-full p-2">
+<img alt="Away Team Logo" class="w-12 h-12 object-contain" data-alt="Man City Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA76jeWhba6UcxceRi1apkETvpJQuUzLf2Vva9KntYLOl5FROnFJsu20IjaJFlarWgOYCKuxWEw8zP7cvkKtcddNd8kA2ERmbR2JyAfqids4zqZjTXgeVzSS6jKi_pLNhLt2Mm4ym5SYZ9AjNVTdSr9j5czd9fYJOBCGeLPLHYMYamrAL6YOQqdimzCT4Ge9MILE7felLVpEl5E4UM3SK7Ti3vUvdZxArHRSazztwy_v5ugf5VOCaATKQv9_uChmuRWtiQjYnx6lRxK"/>
+</div>
+<span class="text-xs font-bold text-center">Man City</span>
+</div>
+</div>
+<!-- Odds Section -->
+<div class="grid grid-cols-3 gap-3">
+<div class="odds-chip flex flex-col items-center justify-center py-3 rounded-xl border border-white/5">
+<span class="text-[10px] text-gray-400 font-bold mb-1">1</span>
+<span class="text-sm font-black">2.10</span>
+</div>
+<div class="odds-chip flex flex-col items-center justify-center py-3 rounded-xl border border-white/5">
+<span class="text-[10px] text-gray-400 font-bold mb-1">X</span>
+<span class="text-sm font-black">3.40</span>
+</div>
+<div class="odds-chip flex flex-col items-center justify-center py-3 rounded-xl border border-white/5">
+<span class="text-[10px] text-gray-400 font-bold mb-1">2</span>
+<span class="text-sm font-black">4.20</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Join as Tipster CTA -->
+<div class="px-4 pt-8">
+<div class="bg-gradient-to-r from-primary/10 to-primary/20 border border-primary/30 rounded-2xl p-6 flex items-center justify-between">
+<div class="flex-1">
+<h3 class="text-primary text-lg font-black leading-tight mb-1">Turn Insights into Profit</h3>
+<p class="text-gray-400 text-xs font-normal">Apply to become a verified tipster.</p>
+</div>
+<button class="bg-primary text-background-dark font-black text-xs px-5 py-3 rounded-xl ml-4">
+                    JOIN NOW
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<nav class="fixed bottom-0 w-full h-20 glass-nav flex items-center justify-around px-4 pb-4">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined fill-[1]">home</span>
+<span class="text-[10px] font-bold uppercase">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-500">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold uppercase">Tips</span>
+</div>
+<div class="relative -top-6">
+<div class="bg-primary h-14 w-14 rounded-2xl flex items-center justify-center shadow-[0_8px_20px_rgba(13,242,89,0.3)] rotate-45">
+<span class="material-symbols-outlined text-background-dark text-3xl -rotate-45">add</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-500">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="text-[10px] font-bold uppercase">Stats</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-500">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase">Profile</span>
+</div>
+</nav>
+</body></html>
